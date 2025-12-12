@@ -1,3 +1,22 @@
+# 전체 디렉토리 구조
+```bash
+src/
+├── features/
+├── shared/
+├── App.tsx
+└── main.tsx
+```
+프로젝트는 크게 **도메인 영역(features)** 과 <br/>
+**공유 영역(shared)** 으로 분리된다.
+
+> **`features` 의 역할**<br/>
+features는 도메인(기능)별 비즈니스 로직의 경계를 정의한다.<br/>
+하나의 feature는 독립적인 작은 애플리케이션처럼 동작해야 한다.<br/>
+
+> **`shared` 의 역할**<br/>
+shared는 모든 feature가 공통으로 사용하는 코드만 위치한다.<br/>
+도메인 개념이 들어가면 안 된다.<br/>
+
 # 프로젝트 디렉토리 구조
 
 ```bash
@@ -33,25 +52,6 @@ src/
 ├── App.tsx                       # Route
 └── main.tsx                      # 진입점
 ```
-
-## 전체 디렉토리 구조
-```bash
-src/
-├── features/
-├── shared/
-├── App.tsx
-└── main.tsx
-```
-프로젝트는 크게 **도메인 영역(features)** 과 <br/>
-**공유 영역(shared)** 으로 분리된다.
-
-> **`features` 의 역할**<br/>
-features는 도메인(기능)별 비즈니스 로직의 경계를 정의한다.<br/>
-하나의 feature는 독립적인 작은 애플리케이션처럼 동작해야 한다.<br/>
-
-> **`shared` 의 역할**<br/>
-shared는 모든 feature가 공통으로 사용하는 코드만 위치한다.<br/>
-도메인 개념이 들어가면 안 된다.<br/>
 
 ## 이 구조를 사용하는 이유
 이 구조는 다음을 목표로 한다.
